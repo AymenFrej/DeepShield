@@ -98,13 +98,13 @@ Recommended notebook execution order:
 
 ## Results
 
-| Model | Accuracy | Precision | Recall | F1-score |
-| --- | --- | --- | --- | --- |
-| Simple CNN | To be added | To be added | To be added | To be added |
-| VGG | To be added | To be added | To be added | To be added |
-| ResNet | To be added | To be added | To be added | To be added |
-| EfficientNet | To be added | To be added | To be added | To be added |
-| R(2+1)D | To be added | To be added | To be added | To be added |
+| Model | Accuracy |
+| --- | --- |
+| Simple CNN | 0.69 |
+| VGG | 0.725 |
+| ResNet | 0.725 |
+| EfficientNet | 0.88 |
+| R(2+1)D | 0.895 |
 
 ## Keywords
 
